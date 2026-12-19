@@ -1,0 +1,32 @@
+{
+  "productName": "VideoDW",
+  "version": "2.0.0",
+  "identifier": "com.xiuyang17.videodw",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "VideoDW · 视频下载器",
+        "width": 1120,
+        "height": 760,
+        "minWidth": 840,
+        "minHeight": 610,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data:; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico"],
+    "windows": { "nsis": { "languages": ["SimpChinese", "English"], "displayLanguageSelector": false } }
+  }
+}

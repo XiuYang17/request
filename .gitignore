@@ -3,3 +3,6 @@ __pycache__/
 tools/
 build/
 dist/
+node_modules/
+target/
+desktop/src-tauri/gen/
